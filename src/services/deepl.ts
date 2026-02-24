@@ -276,7 +276,8 @@ export class DeepL implements TranslationService {
       // see https://developers.deepl.com/docs/xml-and-html-handling/html
       // set in order to indicate to DeepL that the interpolated strings that the matcher
       // replaced with `<span translate="no">${index}</span> should not be translated
-      tag_handling: 'html',
+      // tag handling is not use because it makes conflicts with our ICU handling and thus wrong translations
+      // tag_handling: 'html',
       // set to 1, because all newlines in the source text should be preserved
       split_sentences: '1',
     };
