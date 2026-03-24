@@ -1,6 +1,6 @@
 {
-  "name": "json-autotranslate",
-  "description": "Translate a folder of JSON files containing translations into multiple languages.",
+  "name": "pix-json-auto-translate",
+  "description": "Translate a folder of JSON files containing translations into multiple languages. (PIX Version)",
   "version": "1.16.1",
   "main": "lib/index.js",
   "license": "MIT",
@@ -11,10 +11,16 @@
     "prepublishOnly": "tsc",
     "prepare": "npm run build"
   },
-  "author": {
-    "name": "Leo Bernard",
-    "url": "https://leolabs.org"
-  },
+  "authors": [
+    {
+      "name": "Leo Bernard",
+      "url": "https://leolabs.org"
+    },
+    {
+      "name": "PIX",
+      "url": "https://pix.fr"
+    }
+  ],
   "keywords": [
     "google-translate",
     "translate",
@@ -24,9 +30,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/leolabs/json-autotranslate.git"
+    "url": "https://github.com/1024pix/pix-json-auto-translate.git"
   },
-  "homepage": "https://github.com/leolabs/json-autotranslate",
+  "homepage": "https://github.com/1024pix/pix-json-auto-translate",
   "files": [
     "lib/*"
   ],
